@@ -20,9 +20,7 @@
     }; 
 
     # Niri WM
-    niri = {
-      enable = true;
-    };
+    niri.enable = true;
   };
 
   # Gnome DE and GDM.
@@ -32,6 +30,10 @@
   };
 
   environment = {
+    systemPackages = with pkgs; [
+      xwayland-satellite
+    ];
+
     cosmic.excludePackages = with pkgs; [
       # Empty for now.
     ];
