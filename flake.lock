@@ -56,8 +56,8 @@
     "private": {
       "flake": false,
       "locked": {
-        "lastModified": 1795488063,
-        "narHash": "sha256-kqLNUIrR/EpVXoMV793k+oIUHWkoE7GPq0IgXtXpwsw=",
+        "lastModified": 1796342230,
+        "narHash": "sha256-20J1Fn/oNJFRsdACHhXL6pFXwmoTBgMOzCbkJoF8OzI=",
         "path": "/home/redmouse/System_Files/private",
         "type": "path"
       },

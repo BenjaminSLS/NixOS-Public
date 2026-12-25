@@ -72,7 +72,17 @@ I have enjoyed using NixOS since I rebuilt my first configuration several years 
 
 ## Installing NixOS-Public
 
-### Using NixOS-Private
+### Using NixOS-Build
+
+Download 'build_system.py' [NixOS-Build](https://github.com/BenjaminSLS/NixOS-Build)
+
+Set requested information (All available online in NixOS docs/Linux forums)
+
+Move to your systems directory and rebuild your system 'sudo nixos-rebuild switch .#"hostname"'
+
+Done!
+
+### The old fashioned way.
 ```bash
 mkdir ~/system_files
 
